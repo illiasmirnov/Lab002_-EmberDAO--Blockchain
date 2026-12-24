@@ -1,0 +1,91 @@
+{
+  "rows": [
+    {
+      "label": "Deploy AccessHub",
+      "gas": 386073
+    },
+    {
+      "label": "Deploy EvidenceRegistry",
+      "gas": 262594
+    },
+    {
+      "label": "Deploy ProposalBook",
+      "gas": 932736
+    },
+    {
+      "label": "setMember",
+      "gas": 45944
+    },
+    {
+      "label": "register",
+      "gas": 54049
+    },
+    {
+      "label": "create",
+      "gas": 104834
+    },
+    {
+      "label": "recordModel",
+      "gas": 108739
+    },
+    {
+      "label": "decide",
+      "gas": 35367
+    },
+    {
+      "label": "execute",
+      "gas": 35177
+    },
+    {
+      "label": "expire",
+      "gas": 34412
+    },
+    {
+      "label": "proposeOracle",
+      "gas": 47344
+    },
+    {
+      "label": "acceptOracle",
+      "gas": 28207
+    },
+    {
+      "label": "setPaused true",
+      "gas": 45039
+    },
+    {
+      "label": "setPaused false",
+      "gas": 23127
+    },
+    {
+      "label": "benchmark wide",
+      "gas": 88902
+    },
+    {
+      "label": "benchmark packed",
+      "gas": 44759
+    },
+    {
+      "label": "benchmark explicit zero",
+      "gas": 45945
+    },
+    {
+      "label": "benchmark implicit zero",
+      "gas": 43689
+    }
+  ],
+  "scenarioGas": 338166,
+  "ethUsd": 3000,
+  "costs": [
+    {
+      "gwei": 10,
+      "eth": 0.00338166,
+      "usd": 10.14498
+    },
+    {
+      "gwei": 50,
+      "eth": 0.0169083,
+      "usd": 50.724900000000005
+    }
+  ],
+  "note": "ETH_USD illustrative unless explicitly supplied; benchmark comparisons use isolated operations, not full contract versions."
+}

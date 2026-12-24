@@ -1,0 +1,19 @@
+Function,Gas
+Deploy AccessHub,386073
+Deploy EvidenceRegistry,262594
+Deploy ProposalBook,932736
+setMember,45944
+register,54049
+create,104834
+recordModel,108739
+decide,35367
+execute,35177
+expire,34412
+proposeOracle,47344
+acceptOracle,28207
+setPaused true,45039
+setPaused false,23127
+benchmark wide,88902
+benchmark packed,44759
+benchmark explicit zero,45945
+benchmark implicit zero,43689

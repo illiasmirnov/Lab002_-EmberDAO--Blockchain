@@ -1,0 +1,18 @@
+
+Detector: timestamp
+ProposalBook.create(bytes32,uint64) (contracts/ProposalBook.sol#40-53) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadline <= block.timestamp || deadline > block.timestamp + 2592000 (contracts/ProposalBook.sol#43)
+ProposalBook._before(ProposalBook.Proposal) (contracts/ProposalBook.sol#64-65) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= p.deadline (contracts/ProposalBook.sol#64)
+ProposalBook.expire(uint256) (contracts/ProposalBook.sol#107-114) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < p.deadline (contracts/ProposalBook.sol#111)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+. analyzed (4 contracts with 102 detectors), 3 result(s) found
+'npx hardhat clean' running (wd: /workspace/scratch/b8f223501545/ember-dao-lab2)
+'npx hardhat clean --global' running (wd: /workspace/scratch/b8f223501545/ember-dao-lab2)
+Problem executing hardhat: npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+'npx hardhat compile --force' running (wd: /workspace/scratch/b8f223501545/ember-dao-lab2)

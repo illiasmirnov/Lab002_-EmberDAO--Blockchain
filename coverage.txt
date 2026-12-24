@@ -1,0 +1,111 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ember-dao-lab2@1.0.0 coverage
+> hardhat coverage
+
+
+Version
+=======
+> solidity-coverage: v0.8.14
+
+Instrumenting for coverage...
+=============================
+
+> AccessHub.sol
+> EvidenceRegistry.sol
+> ProposalBook.sol
+
+Coverage skipped for:
+=====================
+
+> GasComparison.sol
+
+Compilation:
+============
+
+Compiled 4 Solidity files successfully (evm target: paris).
+
+Network Info
+============
+> HardhatEVM: v2.26.3
+> network:    hardhat
+
+
+
+  Deterministic fuzzing and invariants
+    ✔ 32 inputs preserve evidence, one assessment and terminal-state invariants (4502ms)
+
+  Ember DAO
+    ✔ admin
+    ✔ oracle
+    ✔ member
+    ✔ constructor zero (39ms)
+    ✔ member event (492ms)
+    ✔ member revoked
+    ✔ nonadmin member grant
+    ✔ zero member
+    ✔ same member
+    ✔ nonadmin pause
+    ✔ pause event
+    ✔ resume
+    ✔ same pause
+    ✔ nomination
+    ✔ nomination denied
+    ✔ invalid nominee zero
+    ✔ invalid nominee same
+    ✔ accept denied
+    ✔ accept event
+    ✔ registry owner
+    ✔ registry wrong owner
+    ✔ registry zero owner (184ms)
+    ✔ registry event
+    ✔ registry duplicate
+    ✔ registry denied
+    ✔ registry zero
+    ✔ registry paused
+    ✔ create event
+    ✔ create denied
+    ✔ create expired
+    ✔ create too far
+    ✔ create wrong evidence
+    ✔ unknown
+    ✔ create paused
+    ✔ model event
+    ✔ model metadata (78ms)
+    ✔ oracle denied
+    ✔ invalid score
+    ✔ invalid version
+    ✔ invalid hash (40ms)
+    ✔ repeat oracle
+    ✔ late oracle (39ms)
+    ✔ new oracle (40ms)
+    ✔ decide too early
+    ✔ decide denied (60ms)
+    ✔ decide late (45ms)
+    ✔ reject
+    ✔ approve (45ms)
+    ✔ execute denied (62ms)
+    ✔ execute invalid
+    ✔ execute late (56ms)
+    ✔ execute and repeat (90ms)
+    ✔ expire too early
+    ✔ expire pending
+    ✔ expire reviewed (38ms)
+    ✔ expire approved (46ms)
+    ✔ expire rejected (77ms)
+
+
+  58 passing (12s)
+
+-----------------------|----------|----------|----------|----------|----------------|
+File                   |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
+-----------------------|----------|----------|----------|----------|----------------|
+ contracts/            |      100 |    94.87 |      100 |      100 |                |
+  AccessHub.sol        |      100 |      100 |      100 |      100 |                |
+  EvidenceRegistry.sol |      100 |      100 |      100 |      100 |                |
+  ProposalBook.sol     |      100 |    91.67 |      100 |      100 |                |
+-----------------------|----------|----------|----------|----------|----------------|
+All files              |      100 |    94.87 |      100 |      100 |                |
+-----------------------|----------|----------|----------|----------|----------------|
+
+> Istanbul reports written to ./coverage/ and ./coverage.json

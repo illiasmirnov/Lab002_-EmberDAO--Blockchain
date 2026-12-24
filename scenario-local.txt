@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ember-dao-lab2@1.0.0 scenario
+> hardhat run scripts/scenario.js --network localhost
+
+Executed proposal 1 Result(7) [
+  '0x70997970C51812dc3A010C7d01b50e0d17dc79C8',
+  1798126951n,
+  5n,
+  '0x614515aff8eaedc819fcbf67628a952762a679e39fbda6b7cf79d1cdf28c8b94',
+  '0x737475622d763100000000000000000000000000000000000000000000000000',
+  '0x614515aff8eaedc819fcbf67628a952762a679e39fbda6b7cf79d1cdf28c8b94',
+  8200n
+]

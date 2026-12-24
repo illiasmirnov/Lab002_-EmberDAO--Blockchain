@@ -1,0 +1,3 @@
+HTML endpoint OK
+{"expected":"0x614515aff8eaedc819fcbf67628a952762a679e39fbda6b7cf79d1cdf28c8b94","actual":"0x614515aff8eaedc819fcbf67628a952762a679e39fbda6b7cf79d1cdf28c8b94","valid":true}
+{"expected":"0x614515aff8eaedc819fcbf67628a952762a679e39fbda6b7cf79d1cdf28c8b94","actual":"0x5d3e59065815e7a75486d3181a24d546acfa6c2ef85bbf3d286c873e79c67d99","valid":false}

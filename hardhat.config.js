@@ -1,0 +1,10 @@
+require("@nomicfoundation/hardhat-ethers");
+require("@nomicfoundation/hardhat-chai-matchers");
+require("@nomicfoundation/hardhat-verify");
+require("solidity-coverage");
+const {subtask}=require("hardhat/config");
+const {TASK_COMPILE_SOLIDITY_GET_SOLC_BUILD}=require("hardhat/builtin-tasks/task-names");
+subtask(TASK_COMPILE_SOLIDITY_GET_SOLC_BUILD).setAction(async({solcVersion},_,runSuper)=>solcVersion==="0.8.24"?{compilerPath:require.resolve("solc/soljson.js"),isSolcJs:true,version:solcVersion,longVersion:require("solc").version()}:runSuper());
+const networks={localhost:{url:"http://127.0.0.1:8545"}};
+if(process.env.SEPOLIA_RPC_URL && process.env.DEPLOYER_KEY) networks.sepolia={url:process.env.SEPOLIA_RPC_URL,accounts:[process.env.DEPLOYER_KEY,...(process.env.MEMBER_KEY && process.env.ORACLE_KEY ? [process.env.MEMBER_KEY,process.env.ORACLE_KEY] : [])]};
+module.exports={solidity:{version:"0.8.24",settings:{optimizer:{enabled:true,runs:200}}},networks,etherscan:{apiKey:process.env.ETHERSCAN_API_KEY||""}};

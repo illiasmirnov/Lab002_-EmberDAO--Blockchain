@@ -1,0 +1,73 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ember-dao-lab2@1.0.0 test
+> hardhat test
+
+Compiled 4 Solidity files successfully (evm target: paris).
+
+
+  Deterministic fuzzing and invariants
+    ✔ 32 inputs preserve evidence, one assessment and terminal-state invariants (3704ms)
+
+  Ember DAO
+    ✔ admin
+    ✔ oracle
+    ✔ member
+    ✔ constructor zero
+    ✔ member event
+    ✔ member revoked
+    ✔ nonadmin member grant
+    ✔ zero member
+    ✔ same member
+    ✔ nonadmin pause
+    ✔ pause event
+    ✔ resume
+    ✔ same pause
+    ✔ nomination
+    ✔ nomination denied
+    ✔ invalid nominee zero
+    ✔ invalid nominee same
+    ✔ accept denied
+    ✔ accept event
+    ✔ registry owner
+    ✔ registry wrong owner
+    ✔ registry zero owner
+    ✔ registry event
+    ✔ registry duplicate
+    ✔ registry denied
+    ✔ registry zero
+    ✔ registry paused
+    ✔ create event
+    ✔ create denied
+    ✔ create expired
+    ✔ create too far
+    ✔ create wrong evidence
+    ✔ unknown
+    ✔ create paused
+    ✔ model event
+    ✔ model metadata
+    ✔ oracle denied
+    ✔ invalid score
+    ✔ invalid version
+    ✔ invalid hash
+    ✔ repeat oracle
+    ✔ late oracle
+    ✔ new oracle
+    ✔ decide too early
+    ✔ decide denied
+    ✔ decide late
+    ✔ reject
+    ✔ approve
+    ✔ execute denied
+    ✔ execute invalid
+    ✔ execute late
+    ✔ execute and repeat
+    ✔ expire too early
+    ✔ expire pending
+    ✔ expire reviewed
+    ✔ expire approved
+    ✔ expire rejected
+
+
+  58 passing (7s)
+

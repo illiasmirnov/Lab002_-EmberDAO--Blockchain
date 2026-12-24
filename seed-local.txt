@@ -1,0 +1,6 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ember-dao-lab2@1.0.0 seed
+> hardhat run scripts/seed.js --network localhost
+
+Evidence: 0xc53d4db26b7edcbcc1a1e2dbf3af14b599684c27fc0686407682e9e6f40827cb Original valid: true Tampered valid: false
